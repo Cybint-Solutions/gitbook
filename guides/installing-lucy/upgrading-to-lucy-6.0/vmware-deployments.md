@@ -72,7 +72,7 @@ Do not remove holds from other packages unless specifically required.
 On the the Lucy VM, download and extract the upgrade package:
 
 ```bash
-wget https://download.phishing-server.com/dl/lucy-v6-upgrade-vmware.zip
+wget https://update1.phishing-server.com/ubuntu/adapt/lucy-v6-upgrade-vmware.zip
 unzip lucy-v6-upgrade-vmware.zip
 cd lucy-v6-upgrade-vmware
 chmod +x main-upgrade.sh
