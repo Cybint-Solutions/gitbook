@@ -180,6 +180,8 @@
   * [Dashboards](application-reference/dashboards.md)
 * [Troubleshooting FAQs](troubleshooting-faqs.md)
 * [Release Notes](release-notes/README.md)
+  * [6.0.4](release-notes/6.0.4.md)
+  * [6.0.3](release-notes/6.0.3.md)
   * [6.0.2](release-notes/6.0.2.md)
   * [6.0.1](release-notes/6.0.1.md)
   * [6.0](release-notes/6.0.md)
